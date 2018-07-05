@@ -1,0 +1,7 @@
+Welcome to the BegBorrowSteal-Server wiki!
+
+Beg Borrow Steal Server components lets user create their book catalogue digitally inside the app. A user can add books they own to their catalogue with integration support from GoodReads (i.e. Book Name / ISBN search or barcode search). The catalogue is termed as BookCase. Users can maintain their Bookcase by adding/updating/removing books from their bookcase. Users can see other users bookcase and ask to beg / borrow / steal for a particular book.
+
+Beg - A custom mark as favourite option . A user can track all his begged items later from his own homepage. Borrow - Request a book to borrow with a specific time span by which the user pledges to return . Steal - A user can steal i.e. request to buy the book. The user need to quote a price if the book is not marked for sale, else can match or negotiate the price for which the book is placed for sale. (We are calling it steal cause we expect the user to have a good deal out of the buy).
+
+Both borrow and Steal have a different workflow and would be updated with proper documentation explaining the flow chart and a proper documentation. APIs for server components would be presented in the API documentation.
